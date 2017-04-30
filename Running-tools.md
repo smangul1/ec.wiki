@@ -9,7 +9,7 @@ to download | ready | ready | ready | ready | to simulate |
 All the data are simulated and stored here: /u/home/n/ngcrawfo/scratch/ERROR_CORRECTION/wgs_simulation/datasets There are three folders: t1, t2, t3 the filenames are self-explanatory
 ```
 
-## T2
+## T2 
 ```
 u/home/n/ngcrawfo/project-zarlab/igor/VIRAL_CORRECTION/tools/data/datasets_no_barcodes_no_index Files:
 SRR1543964.fastq
@@ -38,6 +38,16 @@ b) /u/home/n/ngcrawfo/project-zarlab/igor/imrep_revision/data/simulation/TRA
 | T1 | Bless | Fiona | pollux | BFC | Lighter | Musket | Racer | Reptile | Quake | SOAPdenovo2 Corrector | ECHO | Coral | 
 | S1 | Bless | Fiona | pollux | BFC | Lighter | Musket | Racer | Reptile | Quake | SOAPdenovo2 Corrector | ECHO | Coral |
 | T2 | Bless | Fiona | pollux | BFC | Lighter | Musket | Racer | Reptile | Quake | SOAPdenovo2 Corrector | ECHO | Coral | 
-| S2 | Bless | Fiona | pollux | BFC | Lighter | Musket | Racer | Reptile | Quake | SOAPdenovo2 Corrector | ECHO | Coral |
+| S2 | harry | Fiona | pollux | douglasy | Arvin | Arvin | kevin | Igor | Arvin | Igor | harry | douglasy |
 | T3 | Bless | Fiona | pollux | BFC | Lighter | Musket | Racer | Reptile | Quake | SOAPdenovo2 Corrector | ECHO | Coral | 
 | S3 | Bless | Fiona | pollux | BFC | Lighter | Musket | Racer | Reptile | Quake | SOAPdenovo2 Corrector | ECHO | Coral |
+
+# Samples to fail
+### S2
+
+```
+/u/home/n/ngcrawfo/project-zarlab/igor/imrep_revision/data/simulation/IGH/sim_rl_50_cov_16.fastq
+    /u/home/n/ngcrawfo/project-zarlab/igor/imrep_revision/data/simulation/IGH/sim_rl_50_cov_32.fastq
+    /u/home/n/ngcrawfo/project-zarlab/igor/imrep_revision/data/simulation/TRA/sim_rl_75_cov_64.fastq
+```
+
