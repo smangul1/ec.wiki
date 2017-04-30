@@ -42,6 +42,13 @@ b) /u/home/n/ngcrawfo/project-zarlab/igor/imrep_revision/data/simulation/TRA
 | T3 | Bless | Fiona | pollux | BFC | Lighter | Musket | Racer | Reptile | Quake | SOAPdenovo2 Corrector | ECHO | Coral | 
 | S3 | Bless | Fiona | pollux | BFC | Lighter | Musket | Racer | Reptile | Quake | SOAPdenovo2 Corrector | ECHO | Coral |
 
+
+# Data location on Hoffman
+
+## Data uploaded to ? Google Drive
+
+We need to uplaod results of each tool to Google Drive (?)
+
 # Samples to fail
 ### S2
 
