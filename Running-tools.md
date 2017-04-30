@@ -25,8 +25,12 @@ SRR1543973.fastq
 a) /u/home/n/ngcrawfo/project-zarlab/igor/imrep_revision/data/simulation/IGH
 b) /u/home/n/ngcrawfo/project-zarlab/igor/imrep_revision/data/simulation/TRA
 
-#T3 
+# T3 
 
 29M reads
 
+# Current results
+
+| Dataset | Bless | Fiona | pollux | BFC | Lighter | Musket | Racer | Reptile | Quake | SOAPdenovo2 Corrector | ECHO | Coral | 
+| --- |  --- |   --- |   --- |   --- |   --- |   --- |   --- |   --- |   --- |   --- |   --- |    
 
