@@ -5,10 +5,12 @@ to download | ready | ready | ready | ready | to simulate |
 
 ### S1
 
+```
 All the data are simulated and stored here: /u/home/n/ngcrawfo/scratch/ERROR_CORRECTION/wgs_simulation/datasets There are three folders: t1, t2, t3 the filenames are self-explanatory
+```
 
 ## T2
-
+```
 u/home/n/ngcrawfo/project-zarlab/igor/VIRAL_CORRECTION/tools/data/datasets_no_barcodes_no_index Files:
 SRR1543964.fastq
 SRR1543965.fastq
@@ -20,17 +22,17 @@ SRR1543970.fastq
 SRR1543971.fastq
 SRR1543972.fastq
 SRR1543973.fastq
-
+```
 ## S2
+```
 a) /u/home/n/ngcrawfo/project-zarlab/igor/imrep_revision/data/simulation/IGH
 b) /u/home/n/ngcrawfo/project-zarlab/igor/imrep_revision/data/simulation/TRA
-
+```
 # T3 
-
+```
 29M reads
-
+```
 # Current results
-
 | Dataset | Bless | Fiona | pollux | BFC | Lighter | Musket | Racer | Reptile | Quake | SOAPdenovo2 Corrector | ECHO | Coral | 
-| --- |  --- |   --- |   --- |   --- |   --- |   --- |   --- |   --- |   --- |   --- |   --- |    
+| --- |  --- |   --- |   --- |   --- |   --- |   --- |   --- |   --- |   --- |   --- |   --- |    --- | 
 
