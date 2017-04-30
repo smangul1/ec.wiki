@@ -30,8 +30,10 @@ b) /u/home/n/ngcrawfo/project-zarlab/igor/imrep_revision/data/simulation/TRA
 ```
 # T3 
 ```
-29M reads
+1 sample, 29M reads
+/u/home/s/serghei/project/EC_survey/T3/
 ```
+
 # Current results
 | Dataset | Bless | Fiona | pollux | BFC | Lighter | Musket | Racer | Reptile | Quake | SOAPdenovo2 Corrector | ECHO | Coral | 
 | --- |  --- |   --- |   --- |   --- |   --- |   --- |   --- |   --- |   --- |   --- |   --- |    --- | 
