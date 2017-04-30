@@ -2,5 +2,23 @@ T1 | S1 | T2 | S2 | T3 | S3 |
 ---| ---| ---| ---| ---| ---| 
 genome in the bottle | simulated WGS | real TCR | simulated TCR and BCR | real virus | simulated virus | 
 to download | ready | ready | ready | ready | to simulate |
-T1 | All the data are simulated and stored here: /u/home/n/ngcrawfo/scratch/ERROR_CORRECTION/wgs_simulation/datasets There are three folders: t1, t2, t3 the filenames are self-explanatory | T2 | S2 | T3 | S3 | 
 
+### S1
+
+All the data are simulated and stored here: /u/home/n/ngcrawfo/scratch/ERROR_CORRECTION/wgs_simulation/datasets There are three folders: t1, t2, t3 the filenames are self-explanatory
+
+##T2
+
+u/home/n/ngcrawfo/project-zarlab/igor/VIRAL_CORRECTION/tools/data/datasets_no_barcodes_no_index Files:
+SRR1543964.fastq
+SRR1543965.fastq
+SRR1543966.fastq
+SRR1543967.fastq
+SRR1543968.fastq
+SRR1543969.fastq
+SRR1543970.fastq
+SRR1543971.fastq
+SRR1543972.fastq
+SRR1543973.fastq
+
+## S2
