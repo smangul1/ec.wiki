@@ -42,7 +42,7 @@ This is paired-end data (composed of 2 files). In case tools don't accept paired
 | S1 | Bless | Fiona | pollux | BFC | Lighter | Musket | Racer | Reptile | Quake | SOAPdenovo2 Corrector | ECHO | Coral |
 | T2 | Bless | Fiona | pollux | BFC | Lighter | Musket | Racer | Reptile | Quake | SOAPdenovo2 Corrector | ECHO | Coral | 
 | S2 | harry/igor | igor | igor | douglasy | Arvin | Arvin | kevin | Igor/Kevin /u/scratch2/k/kahsieh/rr/igh/reptile_output /u/scratch2/k/kahsieh/rr/tra/reptile_output | Arvin | Igor | harry | douglasy |
-| T3 | Bless | Fiona | pollux | BFC | todo: Russell | todo: Russell | Racer | Reptile | Quake | SOAPdenovo2 Corrector | ECHO | Coral | 
+| T3 | Bless | Fiona | pollux | BFC | todo: Russell | todo: Russell | Racer | Reptile | Parth | Parth  | Parth | Parth | 
 | S3 | Bless | Fiona | pollux | BFC | Lighter | Musket | Racer | Reptile | Quake | SOAPdenovo2 Corrector | ECHO | Coral |
 
 
