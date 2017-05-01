@@ -32,6 +32,7 @@ b) /u/home/n/ngcrawfo/project-zarlab/igor/imrep_revision/data/simulation/TRA
 ```
 1 sample, 29M reads
 /u/home/s/serghei/project/EC_survey/T3/
+This is paired-end data (composed of 2 files). In case tools don't accept paired-end -> merge the reads into one file
 ```
 
 # Current results
