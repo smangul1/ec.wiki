@@ -41,7 +41,7 @@ b) /u/home/n/ngcrawfo/project-zarlab/igor/imrep_revision/data/simulation/TRA
 | S1 | Bless | Fiona | pollux | BFC | Lighter | Musket | Racer | Reptile | Quake | SOAPdenovo2 Corrector | ECHO | Coral |
 | T2 | Bless | Fiona | pollux | BFC | Lighter | Musket | Racer | Reptile | Quake | SOAPdenovo2 Corrector | ECHO | Coral | 
 | S2 | harry/igor | igor | igor | douglasy | Arvin | Arvin | kevin | Igor/Kevin /u/scratch2/k/kahsieh/rr/igh/reptile_output /u/scratch2/k/kahsieh/rr/tra/reptile_output | Arvin | Igor | harry | douglasy |
-| T3 | Bless | Fiona | pollux | BFC | Lighter | Musket | Racer | Reptile | Quake | SOAPdenovo2 Corrector | ECHO | Coral | 
+| T3 | Bless | Fiona | pollux | BFC | todo: Russell | todo: Russell | Racer | Reptile | Quake | SOAPdenovo2 Corrector | ECHO | Coral | 
 | S3 | Bless | Fiona | pollux | BFC | Lighter | Musket | Racer | Reptile | Quake | SOAPdenovo2 Corrector | ECHO | Coral |
 
 
