@@ -1,4 +1,5 @@
-* pollux: /u/home/n/ngcrawfo/project-zarlab/igor/VIRAL_CORRECTION/tools/pollux/pollux
+*  /u/home/h/harryyan/scratch/serghei/bless 
+pollux: /u/home/n/ngcrawfo/project-zarlab/igor/VIRAL_CORRECTION/tools/pollux/pollux
 * fiona: /u/home/n/ngcrawfo/project-zarlab/igor/VIRAL_CORRECTION/tools/fiona-0.2.8-Linux-x86_64/bin/fiona
 * racer: /u/home/n/ngcrawfo/project-zarlab/igor/VIRAL_CORRECTION/tools/racer/RACER
 * reptile: /u/home/n/ngcrawfo/project-zarlab/igor/VIRAL_CORRECTION/tools/reptile-v1.1/src/reptile-v1.1, /u/home/n/ngcrawfo/project-zarlab/igor/VIRAL_CORRECTION/tools/reptile-v1.1/utils/reptile_merger/reptile_merger, /u/home/n/ngcrawfo/project-zarlab/igor/VIRAL_CORRECTION/tools/reptile-v1.1/utils/seq-analy/seq-analy
