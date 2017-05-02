@@ -1,5 +1,5 @@
 Save results here
-/u/scratch/s/serghei
+/u/scratch/s/<username>
 
 
 Make sure to run 
