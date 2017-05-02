@@ -61,3 +61,7 @@ We need to uplaod results of each tool to Google Drive (?)
     /u/home/n/ngcrawfo/project-zarlab/igor/imrep_revision/data/simulation/TRA/sim_rl_75_cov_64.fastq
 ```
 
+# Commands used to run the error correction tools 
+
+
+
