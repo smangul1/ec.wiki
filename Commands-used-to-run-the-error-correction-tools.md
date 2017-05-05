@@ -4,3 +4,4 @@
 | Musket | T3 | /u/home/a/arvin/bin/musket -k 15 3.4 lane2_NoIndex_L002_R* -o output.fasta |
 | Bless | T3 | /u/home/h/harryyan/scratch/serghei/bless/bless/ -read1 /u/scratch/r/rlittman/T3/lane2_NoIndex_L002_R1_assigned2barcodes.fasta -read2  /u/scratch/r/rlittman/T3/lane2_NoIndex_L002_R2_assigned2barcodes.fasta -prefix /u/scratch/r/rlittman/T3/ -kmerlength 15|
 | Fiona | T3 | /u/home/n/ngcrawfo/project-zarlab/igor/VIRAL_CORRECTION/tools/fiona-0.2.8-Linux-x86_64/bin/fiona -g 3400 /u/scratch/r/rlittman/T3/lane2_NoIndex_L002_R* Fiona_T3 output.fasta |
+| Pollux | T3 | /u/home/n/ngcrawfo/project-zarlab/igor/VIRAL_CORRECTION/tools/pollux/pollux -p -i /u/scratch/r/rlittman/T3/lane2_NoIndex_L002_R1_assigned2barcodes.fasta -i  /u/scratch/r/rlittman/T3/lane2_NoIndex_L002_R2_assigned2barcodes.fasta -o /u/scratch/r/rlittman/T3/Pollux_T3 |
