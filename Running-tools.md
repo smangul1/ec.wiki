@@ -42,7 +42,7 @@ This is paired-end data (composed of 2 files). In case tools don't accept paired
 | S1 | Bless | Fiona | pollux | BFC | Lighter | Musket | Racer | Reptile | Quake | SOAPdenovo2 Corrector | ECHO | Coral |
 | T2 | Bless | Fiona | pollux | BFC | Lighter | Musket | Racer | Reptile | Quake | SOAPdenovo2 Corrector | ECHO | Coral | 
 | S2 | harry/igor | igor | igor | douglasy | Arvin | Arvin | kevin | Igor/Kevin /u/scratch2/k/kahsieh/rr/igh/reptile_output /u/scratch2/k/kahsieh/rr/tra/reptile_output | Arvin | Igor | harry | douglasy |
-| T3 | Russell: /u/scratch/r/rlittman/T3/bless_T3 | Russell: /u/scratch/r/rlittman/T3/Fiona_T3 | Russell: /u/scratch/r/rlittman/T3/Pollux_T3 | todo: Russell | Russell: /u/home/r/rlittman/scratch/T3/Lighter | Russell: /u/scratch/r/rlittman/T3/musket_T3/ | Racer | Reptile | Parth | Parth  | Parth | Parth | 
+| T3 | Russell: /u/scratch/r/rlittman/T3/bless_T3 | Russell: /u/scratch/r/rlittman/T3/Fiona_T3 | Russell: /u/scratch/r/rlittman/T3/Pollux_T3 | Russell: /u/scratch/r/rlittman/T3/bfc_T3 | Russell: /u/home/r/rlittman/scratch/T3/Lighter | Russell: /u/scratch/r/rlittman/T3/musket_T3/ | Racer | Reptile | Parth | Parth  | Parth | Parth | 
 | S3 | Bless | Fiona | pollux | BFC | Lighter | Musket | Racer | Reptile | Quake | SOAPdenovo2 Corrector | ECHO | Coral |
 
 
