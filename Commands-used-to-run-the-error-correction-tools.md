@@ -6,3 +6,4 @@
 | Fiona | T3 | /u/home/n/ngcrawfo/project-zarlab/igor/VIRAL_CORRECTION/tools/fiona-0.2.8-Linux-x86_64/bin/fiona -g 3400 /u/scratch/r/rlittman/T3/lane2_NoIndex_L002_R* Fiona_T3 output.fasta |
 | Pollux | T3 | /u/home/n/ngcrawfo/project-zarlab/igor/VIRAL_CORRECTION/tools/pollux/pollux -p -i /u/scratch/r/rlittman/T3/lane2_NoIndex_L002_R1_assigned2barcodes.fasta -i  /u/scratch/r/rlittman/T3/lane2_NoIndex_L002_R2_assigned2barcodes.fasta -o /u/scratch/r/rlittman/T3/Pollux_T3 |
 | BFC | T3 | /u/home/n/ngcrawfo/project-zarlab/igor/VIRAL_CORRECTION/tools/bfc/bfc/ -s 3.4k -k 15 /u/scratch/r/rlittman/T3/lane2_NoIndex_L002_R* bfc_T3 |
+| RACER | T3| /u/home/n/ngcrawfo/project-zarlab/igor/VIRAL_CORRECTION/tools/racer/RACER /u/scratch/r/rlittman/T3/lane2_NoIndex_L002_R_merged_assigned2barcodes.fasta racer_T3 3400 |
