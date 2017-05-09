@@ -10,3 +10,4 @@
 | Quake | T3 | /u/home/a/arvin/bin/Quake/bin/quake.py -f /u/scratch/r/rlittman/T3/lane2_NoIndex_L002_R1_assigned2barcodes.fasta /u/scratch/r/rlittman/T3/lane2_NoIndex_L002_R2_assigned2barcodes.fasta -k 15 -p 4 |
 | coral | T3 | /u/home/n/ngcrawfo/project-zarlab/igor/VIRAL_CORRECTION/tools/coral-1.4.1/coral -fasta /u/scratch/r/rlittman/T3/lane2_NoIndex_L002_R_merged_assigned2barcodes.fasta -o coral_T3 |
 | ECHO | T3 | /u/home/n/ngcrawfo/project-zarlab/igor/VIRAL_CORRECTION/tools/echo_v1_12/ErrorCorrection.py -o output/lane2_NoIndex_L002_R* lane2_NoIndex_L002_R* |
+| REPTILE | T3 | /u/home/n/ngcrawfo/project-zarlab/igor/VIRAL_CORRECTION/tools/reptile-v1.1 lane2_NoIndex_L002_R* , /u/home/n/ngcrawfo/project-zarlab/igor/VIRAL_CORRECTION/tools/reptile-v1.1/utils/reptile_merger/reptile_merger /u/scratch/r/rlittman/T3/lane2_NoIndex_L002_R* REPTILE_T3_generate_errors.e2382845 REPTILE_T3_corrected |
