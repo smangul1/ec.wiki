@@ -9,3 +9,4 @@
 | RACER | T3| /u/home/n/ngcrawfo/project-zarlab/igor/VIRAL_CORRECTION/tools/racer/RACER /u/scratch/r/rlittman/T3/lane2_NoIndex_L002_R_merged_assigned2barcodes.fasta racer_T3 3400 |
 | Quake | T3 | /u/home/a/arvin/bin/Quake/bin/quake.py -f /u/scratch/r/rlittman/T3/lane2_NoIndex_L002_R1_assigned2barcodes.fasta /u/scratch/r/rlittman/T3/lane2_NoIndex_L002_R2_assigned2barcodes.fasta -k 15 -p 4 |
 | coral | T3 | /u/home/n/ngcrawfo/project-zarlab/igor/VIRAL_CORRECTION/tools/coral-1.4.1/coral -fasta /u/scratch/r/rlittman/T3/lane2_NoIndex_L002_R_merged_assigned2barcodes.fasta -o coral_T3 |
+| ECHO | T3 | /u/home/n/ngcrawfo/project-zarlab/igor/VIRAL_CORRECTION/tools/echo_v1_12/ErrorCorrection.py -o output/lane2_NoIndex_L002_R* lane2_NoIndex_L002_R* |
