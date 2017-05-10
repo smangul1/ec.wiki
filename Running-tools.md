@@ -39,8 +39,8 @@ This is paired-end data (composed of 2 files). In case tools don't accept paired
 | Dataset | Bless | Fiona | pollux | BFC | Lighter | Musket | Racer | Reptile | Quake | SOAPdenovo2 Corrector | ECHO | Coral | 
 | --- |  --- |   --- |   --- |   --- |   --- |   --- |   --- |   --- |   --- |   --- |   --- |    --- | 
 | T1 | Bless | Fiona | pollux | To do: Doug | Lighter | Musket | Racer | Reptile | Quake | To do: Doug | ECHO | To do: Doug | 
-| S1 | Bless | Fiona | pollux | To do: Doug | Lighter | Musket | Racer: Kevin | Reptile: Kevin | Quake | To do: Doug | ECHO | To do: Doug |
-| T2 | Bless | Fiona | pollux | Doug: /u/scratch2/d/douglasy/T2/bfc | Lighter | Musket | Racer: Kevin | Reptile: Kevin | Quake | To do: Doug | ECHO | /u/scratch2/d/douglasy/T2/coral | 
+| S1 | Bless | Fiona | pollux | To do: Doug | Lighter | Musket | Kevin (in progress) | Kevin (in progress) | Quake | To do: Doug | ECHO | To do: Doug |
+| T2 | Bless | Fiona | pollux | Doug: /u/scratch2/d/douglasy/T2/bfc | Lighter | Musket | Kevin (in progress) | Kevin (in progress) | Quake | To do: Doug | ECHO | /u/scratch2/d/douglasy/T2/coral | 
 | S2 | harry/igor | igor | igor | Doug: /u/scratch2/d/douglasy/IGH/bfc /u/scratch2/d/douglasy/TRA/bfc| Arvin | Arvin | kevin | Igor/Kevin /u/scratch2/k/kahsieh/rr/igh/reptile_output /u/scratch2/k/kahsieh/rr/tra/reptile_output | Arvin | To do: Doug/Igor | harry | Doug: /u/scratch2/d/douglasy/IGH/coral	/u/scratch2/d/douglasy/TRA/coral|
 | T3 | Russell: /u/scratch/r/rlittman/T3/bless_T3 | Russell: /u/scratch/r/rlittman/T3/Fiona_T3 | Russell: /u/scratch/r/rlittman/T3/Pollux_T3 | Russell: /u/scratch/r/rlittman/T3/bfc_T3 | Russell: /u/home/r/rlittman/scratch/T3/Lighter | Russell: /u/scratch/r/rlittman/T3/musket_T3/ | Russell: /u/scratch/r/rlittman/T3/racer_T3 | /u/scratch/r/rlittman/T3/REPTILE_T3 | Russell: /u/scratch/r/rlittman/T3/quake_T3 | to do: Russell  | /u/scratch/r/rlittman/T3/ECHO_T3 | /u/scratch/r/rlittman/T3/coral_T3 | 
 | S3 | Bless | Fiona | pollux | BFC | Lighter | Musket | Racer | Reptile | Quake | SOAPdenovo2 Corrector | ECHO | Coral |
