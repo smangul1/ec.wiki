@@ -3,3 +3,25 @@ Iterative error correction of long sequencing reads maximizes accuracy and impro
 
 A general example
 https://academic.oup.com/bib/article/doi/10.1093/bib/bbw097/2571395/Evaluation-of-computational-programs-to-predict
+
+## TCR
+- http://www.cell.com/trends/biotechnology/fulltext/S0167-7799(16)30162-7
+- Advanced Methodologies in High-Throughput Sequencing of Immune Repertoires
+
+
+## General 
+- http://www.nature.com/hdy/journal/v118/n2/full/hdy2016102a.html
+- From next-generation resequencing reads to a high-quality variant data set
+
+## Previous work
+
+(Laehnemann et al., 2015) Denoising DNA deep sequencing data-high-throughput sequencing errors and their correction. Briefings in bioinformatics. 
+PMID: 26026159
+
+[1:27] 
+(Molnar and Ilie, 2014) Correcting Illumina data. Briefings in bioinformatics. 
+PMID: 25183248
+
+
+### GIB
+http://www.nature.com/nbt/journal/v32/n3/full/nbt.2835.html
