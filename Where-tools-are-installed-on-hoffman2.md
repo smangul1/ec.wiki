@@ -12,3 +12,4 @@ bfc-kmc: /u/home/n/ngcrawfo/project-zarlab/igor/VIRAL_CORRECTION/tools/bfc-kmc/b
 * SOAPec: /u/home/n/ngcrawfo/project-zarlab/igor/VIRAL_CORRECTION/tools/SOAPec_v2.01/bin/Corrector_AR, /u/home/n/ngcrawfo/project-zarlab/igor/VIRAL_CORRECTION/tools/SOAPec_v2.01/bin/Corrector_HA, /u/home/n/ngcrawfo/project-zarlab/igor/VIRAL_CORRECTION/tools/SOAPec_v2.01/bin/KmerFreq_AR, /u/home/n/ngcrawfo/project-zarlab/igor/VIRAL_CORRECTION/tools/SOAPec_v2.01/bin/KmerFreq_HA
 * ECHO: /u/home/n/ngcrawfo/project-zarlab/igor/VIRAL_CORRECTION/tools/echo_v1_12/ErrorCorrection.py
 * RECKONER: /u/home/b/blhill/code/RECKONER-0.2.1/reckoner
+* SGA: /u/home/b/blhill/local/bin/sga
