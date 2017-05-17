@@ -14,7 +14,7 @@
 | coral | T3 | /u/home/n/ngcrawfo/project-zarlab/igor/VIRAL_CORRECTION/tools/coral-1.4.1/coral -fasta /u/scratch/r/rlittman/T3/lane2_NoIndex_L002_R_merged_assigned2barcodes.fasta -o coral_T3 |
 | | T2 | /u/home/d/douglasy/coral-1.4.1/coral -fq $INFILE -o $OUTFILE -p 1 -k 18|
 | | S2 | /u/home/d/douglasy/coral-1.4.1/coral -fq $INFILE -o $OUTFILE -p 1 -k 18|
-| ECHO | T3 | /u/home/n/ngcrawfo/project-zarlab/igor/VIRAL_CORRECTION/tools/echo_v1_12/ErrorCorrection.py -o output/lane2_NoIndex_L002_R* lane2_NoIndex_L002_R* |
+| ECHO | T3 |  |
 | REPTILE | T3 |  |
 | SOAPec | T2 | Note: you must copy the file to be corrected into your output directory and set working directory as output directory. <br> /u/home/d/douglasy/SOAPec_src_v2.03/src/Kmerfreq_HA/KmerFreq_HA -t 1 -k 18 -l <(echo $INFILE) -L 1000  <br> /u/home/d/douglasy/SOAPec_src_v2.03/src/Corrector_HA/Corrector_HA -o 3 -t 1 -k 18 output.freq.gz <(echo $INFILE) <br> mv $INFILE.cor.single.fq soap_temp <br> rm output* <br> rm $INFILE* <br> mv soap_temp $OUTFILE
 | | S2 | Same as above |
