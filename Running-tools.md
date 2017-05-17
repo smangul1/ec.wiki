@@ -36,7 +36,7 @@ This is paired-end data (composed of 2 files). In case tools don't accept paired
 ```
 
 # Current results
-| Dataset | Bless | Fiona | pollux | BFC | Lighter | Musket | Racer | Reptile | Quake | SOAPdenovo2 Corrector | ECHO | Coral | RECKONER | Trowel | 
+| Dataset | Bless (Harry) | Fiona (Russel) | pollux ((Russel) ) | BFC | Lighter | Musket | Racer | Reptile | Quake | SOAPdenovo2 Corrector | ECHO | Coral | RECKONER | Trowel | 
 | --- |  --- |   --- |   --- |   --- |   --- |   --- |   --- |   --- |   --- |   --- |   --- |    --- |  --- |  -- | 
 | T1 | Bless | Fiona | pollux | To do: Doug | Lighter | Musket | Racer | Reptile | Quake | To do: Doug | ECHO | To do: Doug | TODO: Brian | TODO: Brian |
 | S1 | Bless | Russell:todo | pollux | Doug:<br>/u/scratch2/d/douglasy/S1/t1/bfc <br> /u/scratch2/d/douglasy/S1/t2/bfc <br> /u/scratch2/d/douglasy/S1/t3/bfc | Lighter | Musket | Kevin: /u/scratch2/k/kahsieh/rr/s1_t1/racer_output, /u/scratch2/k/kahsieh/rr/s1_t2/racer_output, /u/scratch2/k/kahsieh/rr/s1_t3/racer_output | Kevin: /u/scratch2/k/kahsieh/rr/s1_t1/reptile_output, /u/scratch2/k/kahsieh/rr/s1_t2/reptile_output, /u/scratch2/k/kahsieh/rr/s1_t3/reptile_output | Quake | Doug:<br>/u/scratch2/d/douglasy/S1/t1/soapec <br> /u/scratch2/d/douglasy/S1/t2/soapec <br> /u/scratch2/d/douglasy/S1/t3/soapec | ECHO | Doug:<br>/u/scratch2/d/douglasy/S1/t1/coral (in progress) <br> /u/scratch2/d/douglasy/S1/t2/coral (in progress) <br> /u/scratch2/d/douglasy/S1/t3/coral (in progress) | TODO: Brian | TODO: Brian |
