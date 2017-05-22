@@ -13,3 +13,4 @@ bfc-kmc: /u/home/n/ngcrawfo/project-zarlab/igor/VIRAL_CORRECTION/tools/bfc-kmc/b
 * ECHO: /u/home/n/ngcrawfo/project-zarlab/igor/VIRAL_CORRECTION/tools/echo_v1_12/ErrorCorrection.py
 * RECKONER: /u/home/b/blhill/code/RECKONER-0.2.1/reckoner
 * SGA: /u/home/b/blhill/local/bin/sga
+* BLESS: /u/home/h/harryyan/bless/bless
