@@ -29,7 +29,6 @@ http://www.nature.com/nbt/journal/v32/n3/full/nbt.2835.html
 
 
 # Examples from other fields
-```
-A comparative evaluation of genome assembly reconciliation tools
-https://genomebiology.biomedcentral.com/articles/10.1186/s13059-017-1213-3?utm_content=buffer0dc3d&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
-```
+
+- A comparative evaluation of genome assembly reconciliation tools
+- https://genomebiology.biomedcentral.com/articles/10.1186/s13059-017-1213-3?utm_content=buffer0dc3d&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
