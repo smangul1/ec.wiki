@@ -11,7 +11,7 @@ for x in `ls compressed`; do python expand.py compressed/$x > expanded/$x; done
 
 ## Generating tables for Read Level gain (corrected/untouched/undercorrected/overcorrected)
 
-For example, for **corrected** statistics on IGH datasets, execute the following command:
+For example, for **corrected** statistics on TRA datasets, execute the following command:
 ```
-echo -e "bfc-18\tbfc-default\tbless\tcoral-18\tcoral-default\techo-18\techo-default\tfiona\tlighter\tmusket\tpollux\tquake\tracer\treptile\tsoapec" > IGH/corrected.tab; a=`for x in bfc-18 bfc-default bless coral-18 coral-default echo-18 echo-default fiona lighter musket pollux quake racer reptile soapec; do echo ../$x.IGH.\^corrected; done | tr '\n' ' '`; paste $a | tr ' ' '\t' | cut -f1,2,4,6,8,10,12,14,16,18,20,22,24,26,28,30 > IGH/corrected.tab
+echo -e ",bfc-18,bfc-default,bless,coral-18,coral-default,echo-18,echo-default,fiona,lighter,musket,pollux,quake,racer,reptile,soapec" > TRA/corrected.tab; a=`for x in bfc-18 bfc-default bless coral-18 coral-default echo-18 echo-default fiona lighter musket pollux quake racer reptile soapec; do echo ../$x.TRA.\^corrected; done | tr '\n' ' '`; paste $a | tr ' ' '\t' | cut -f1,2,4,6,8,10,12,14,16,18,20,22,24,26,28,30 | tr '\t' ','>> TRA/corrected.tab
 ```
