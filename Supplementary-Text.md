@@ -6,7 +6,10 @@
 ```
 for x in `ls compressed`; do python expand.py compressed/$x > expanded/$x; done
 ```
-3. 
+3. Produce plots using the following command:
+```
+for x in `ls expanded | grep tra`; do  Rscript draw.R expanded/$x plots/$x.pdf $x TRA; done
+```
 
 
 ## Generating tables for Read Level gain (corrected/untouched/undercorrected/overcorrected)
