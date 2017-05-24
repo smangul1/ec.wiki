@@ -4,7 +4,7 @@
 | Musket | T3 |  |
 | Bless | T3 |  |
 | Fiona | T3 | /u/home/n/ngcrawfo/project-zarlab/igor/VIRAL_CORRECTION/tools/fiona-0.2.8-Linux-x86_64/bin/fiona -g 3400 /u/home/r/rlittman/project-zarlab/T3_tests/combined_T3.fasta output.fasta |
-| Fiona | T1 | /u/home/p/parthing/project-zarlab/fiona/t1/run.sh |
+| Fiona | T1 | /u/home/n/ngcrawfo/project-zarlab/igor/VIRAL_CORRECTION/tools/fiona-0.2.8-Linux-x86_64/bin/fiona -g 3400 /u/home/p/parthing/project-zarlab/fiona/t1/data/$INFILE.fastq /u/home/p/parthing/project-zarlab/fiona/t1/fiona_out_t1_$OUTFILE.fastq |
 | Pollux | T3 | /u/home/n/ngcrawfo/project-zarlab/igor/VIRAL_CORRECTION/tools/pollux/pollux -p -i /u/home/s/serghei/project/EC_survey/T3/lane2_NoIndex_L002_R1_assigned2barcodes.fasta /u/home/s/serghei/project/EC_survey/T3/lane2_NoIndex_L002_R2_assigned2barcodes.fasta -o output |
 | BFC | T3 |  |
 | | T2 | /u/home/d/douglasy/bfc/bfc -s 405000 -t 1 -k 18 $INFILE > $OUTFILE |
