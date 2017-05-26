@@ -7,12 +7,12 @@ to download | ready | ready | ready | ready | to simulate |
 ### S1
 
 ```
-All the data are simulated and stored here: /u/home/n/ngcrawfo/scratch/ERROR_CORRECTION/wgs_simulation/datasets There are three folders: t1, t2, t3 the filenames are self-explanatory
+All the data are simulated and stored here: /u/scratch2/n/ngcrawfo/ERROR_CORRECTION/wgs_simulation/datasets There are three folders: t1, t2, t3 the filenames are self-explanatory
 ```
 
 ## T2 
 ```
-u/home/n/ngcrawfo/project-zarlab/igor/VIRAL_CORRECTION/tools/data/datasets_no_barcodes_no_index Files:
+/u/home/n/ngcrawfo/project-zarlab/igor/VIRAL_CORRECTION/tools/data/datasets_no_barcodes_no_index Files:
 SRR1543964.fastq
 SRR1543965.fastq
 SRR1543966.fastq
