@@ -7,7 +7,7 @@ to download | ready | ready | ready | ready | to simulate |
 ### S1
 
 ```
-All the data are simulated and stored here: /u/scratch2/n/ngcrawfo/ERROR_CORRECTION/wgs_simulation/datasets There are three folders: t1, t2, t3 the filenames are self-explanatory
+All the data are simulated (NOTE: paired-end) and stored here: /u/scratch2/n/ngcrawfo/ERROR_CORRECTION/wgs_simulation/datasets There are three folders: t1, t2, t3 the filenames are self-explanatory
 ```
 
 ## T2 
