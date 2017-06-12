@@ -8,10 +8,6 @@ to download | ready | ready | ready | ready | to simulate |
 
 ```
 All the data are simulated (NOTE: paired-end) and stored here: /u/scratch2/n/ngcrawfo/ERROR_CORRECTION/wgs_simulation/datasets There are three folders: t1, t2, t3 the filenames are self-explanatory
-For SE data:
-t1: /u/scratch2/r/rlittman/S1_tests/t1/merged_files_t1
-t2: /u/scratch2/r/rlittman/S1_tests/t2/merged_files_t2
-t3: /u/scratch2/r/rlittman/S1_tests/t3/merged_files_t3
 ```
 
 ## T2 
