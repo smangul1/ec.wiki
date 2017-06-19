@@ -7,7 +7,7 @@
 | Fiona | T1 | /u/home/n/ngcrawfo/project-zarlab/igor/VIRAL_CORRECTION/tools/fiona-0.2.8-Linux-x86_64/bin/fiona -g 3400 /u/home/p/parthing/project-zarlab/fiona/t1/data/$INFILE.fastq /u/home/p/parthing/project-zarlab/fiona/t1/fiona_out_t1_$OUTFILE.fastq |
 | Fiona | T2 | /u/home/n/ngcrawfo/project-zarlab/igor/VIRAL_CORRECTION/tools/fiona-0.2.8-Linux-x86_64/bin/fiona -g 3400 /u/home/p/parthing/project-zarlab/t2/$INFILE.fastq  /u/home/p/parthing/project-zarlab/t2/fiona_output/$OUTFILE.fastq
 | Pollux | T1 | /u/home/n/ngcrawfo/project-zarlab/igor/VIRAL_CORRECTION/tools/pollux/pollux -p -i /u/home/p/parthing/project-zarlab/pollux/t1/data/$INFILE1.fastq /u/home/p/parthing/project-zarlab/pollux/t1/data/$INFILE2.fastq -o /u/home/p/parthing/project-zarlab/pollux/t1/results/pollux_out_file.fastq
-| Pollux | T3 | /u/home/n/ngcrawfo/project-zarlab/igor/VIRAL_CORRECTION/tools/pollux/pollux -p -i /u/home/s/serghei/project/EC_survey/T3/lane2_NoIndex_L002_R1_assigned2barcodes.fasta /u/home/s/serghei/project/EC_survey/T3/lane2_NoIndex_L002_R2_assigned2barcodes.fasta -o output |
+| Pollux | T2 | /u/home/n/ngcrawfo/project-zarlab/igor/VIRAL_CORRECTION/tools/pollux/pollux -i /u/home/p/parthing/project-zarlab/t2/$INFILE.fastq -o /u/home/p/parthing/project-zarlab/t2/pollux_output/$OUTFILE.fastq | Pollux | T3 | /u/home/n/ngcrawfo/project-zarlab/igor/VIRAL_CORRECTION/tools/pollux/pollux -p -i /u/home/s/serghei/project/EC_survey/T3/lane2_NoIndex_L002_R1_assigned2barcodes.fasta /u/home/s/serghei/project/EC_survey/T3/lane2_NoIndex_L002_R2_assigned2barcodes.fasta -o output |
 | BFC | T3 |  |
 | | T2 | /u/home/d/douglasy/bfc/bfc -s 405000 -t 1 -k 18 $INFILE > $OUTFILE |
 | | S2 | /u/home/d/douglasy/bfc/bfc -s 405000 -t 1 -k 18 $INFILE > $OUTFILE |
