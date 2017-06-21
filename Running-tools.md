@@ -4,6 +4,12 @@ T1 | S1 | T2 | S2 | T3 | S3 |
 genome in the bottle | simulated WGS | real TCR | simulated TCR and BCR | real virus | simulated virus | 
 to download | ready | ready | ready | ready | to simulate |
 
+#T1
+```
+/u/home/s/serghei/project/1000G/subset_24/WGS_fastq
+```
+
+
 ### S1
 
 ```
