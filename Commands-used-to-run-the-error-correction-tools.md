@@ -2,7 +2,7 @@
 | --- | --- | --- |
 | Lighter |  T3 | /u/home/r/rlittman/Lighter/lighter -r  /u/home/r/rlittman/scratch/T3/lane2_NoIndex_L002_R1_assigned2barcodes.fasta -r /u/home/r/rlittman/scratch/T3/lane2_NoIndex_L002_R2_assigned2barcodes.fasta -K 15 3400 -t 8 |
 | Musket | T3 |  |
-| Bless | T3 |  |
+| Bless | T3 | ./bless -read1 <forward fastq> -read2 <reverse fastq> -load prefix -prefix <new prefix> -kmerlength <k-mer length> |
 | Fiona | T3 | /u/home/n/ngcrawfo/project-zarlab/igor/VIRAL_CORRECTION/tools/fiona-0.2.8-Linux-x86_64/bin/fiona -g 3400 /u/home/r/rlittman/project-zarlab/T3_tests/combined_T3.fasta output.fasta |
 | Fiona | T1 | /u/home/n/ngcrawfo/project-zarlab/igor/VIRAL_CORRECTION/tools/fiona-0.2.8-Linux-x86_64/bin/fiona -g 3400 /u/home/p/parthing/project-zarlab/fiona/t1/data/$INFILE.fastq /u/home/p/parthing/project-zarlab/fiona/t1/fiona_out_t1_$OUTFILE.fastq |
 | Fiona | T2 | /u/home/n/ngcrawfo/project-zarlab/igor/VIRAL_CORRECTION/tools/fiona-0.2.8-Linux-x86_64/bin/fiona -g 3400 /u/home/p/parthing/project-zarlab/t2/$INFILE.fastq  /u/home/p/parthing/project-zarlab/t2/fiona_output/$OUTFILE.fastq
