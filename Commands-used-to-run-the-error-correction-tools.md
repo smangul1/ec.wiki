@@ -1,6 +1,7 @@
 | Tools |  Dataset | Commands |
 | --- | --- | --- |
 | Lighter |  T3 | /u/home/r/rlittman/Lighter/lighter -r  /u/home/r/rlittman/scratch/T3/lane2_NoIndex_L002_R1_assigned2barcodes.fasta -r /u/home/r/rlittman/scratch/T3/lane2_NoIndex_L002_R2_assigned2barcodes.fasta -K 15 3400 -t 8 |
+| Lighter | S1 New | /u/home/a/arvin/bin/lighter -r ~/project-zarlab/s1/$INFILE.fastq -K 19 3000000000 |
 | Musket | T3 |  |
 | Bless | T3 | ./bless -read1 $FORWARD_FASTQ -read2 $REVERSE_FASTQ -load prefix -prefix $PREFIX -kmerlength $KMER_LENGTH |
 | Fiona | T3 | /u/home/n/ngcrawfo/project-zarlab/igor/VIRAL_CORRECTION/tools/fiona-0.2.8-Linux-x86_64/bin/fiona -g 3400 /u/home/r/rlittman/project-zarlab/T3_tests/combined_T3.fasta output.fasta |
