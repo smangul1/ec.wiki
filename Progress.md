@@ -1,1 +1,1 @@
-Serghei - i am writing the manuscript now
+- Serghei - i am writing the manuscript now
