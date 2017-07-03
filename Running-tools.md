@@ -50,7 +50,7 @@ This is paired-end data (composed of 2 files). In case tools don't accept paired
 ```
 
 # Current results
-| Dataset | Bless (Harry) | Fiona (Russel) | pollux ((Russel) ) | BFC | Lighter | Musket | Racer | Reptile | Quake | SOAPdenovo2 Corrector | ECHO | Coral | RECKONER | SGA | 
+| Dataset | Bless (Harry) | Fiona (Russel) | pollux ((Russel) ) | BFC | Lighter | Musket | Racer | Reptile | Quake (Taylor & German)| SOAPdenovo2 Corrector | ECHO | Coral | RECKONER | SGA | 
 | --- |  --- |   --- |   --- |   --- |   --- |   --- |   --- |   --- |   --- |   --- |   --- |    --- |  --- |  -- | 
 | T1-NEW! |  --- |   Russell: in Progress | /u/scratch2/r/rlittman/T1_tests/merged_files/pollux_T1 |  To do: Doug |   /u/scratch2/r/rlittman/T1_tests/merged_files/lighter_T1 |   --- |  Russell: in Progress |   --- |   --- | To do: Doug |  Russell: in Progress | To do: Doug |  --- |  -- | 
 | S1-NEW! |  --- |  Fiona: Parth queued|   Russell: in Progress | To do: Doug |  Lighter: Parth queued |   Musket: Parth queued |   t1:/u/scratch2/r/rlittman/S1_tests_new/t1/merged_files/racer_S1_t1 t2:/u/scratch2/r/rlittman/S1_tests_new/t2/merged_files/racer_S1_t2 |   --- |   --- | To do: Doug |   t1:/u/scratch2/r/rlittman/S1_tests_new/t1/merged_files/echo_S1_t1/output t2:/u/scratch2/r/rlittman/S1_tests_new/t2/merged_files/echo_S1_t2/output | To do: Doug |  --- |  Brian: /u/scratch2/b/blhill/ec_results/sga/s1/t1 /u/scratch2/b/blhill/ec_results/sga/s1/t2  | 
