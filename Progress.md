@@ -6,5 +6,5 @@ DAY OFF
 
 # July 3, 2017
 
-- Serghei - i am writing the manuscript now
+- Serghei - I am working on  manuscript 
 
