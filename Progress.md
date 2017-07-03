@@ -8,4 +8,5 @@ DAY OFF
 
 - Serghei - I am working on  manuscript 
 - German and Taylor - working on Quake
+- Brian - working on RECKONER
 
