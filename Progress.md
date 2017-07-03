@@ -7,4 +7,5 @@ DAY OFF
 # July 3, 2017
 
 - Serghei - I am working on  manuscript 
+- German and Taylor - working on Quake
 
