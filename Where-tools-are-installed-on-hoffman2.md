@@ -1,4 +1,4 @@
-*  /u/home/h/harryyan/scratch/serghei/bless 
+*  bless : /u/home/s/serghei/code/import/bless --- is WORKING ! 
 pollux: /u/home/n/ngcrawfo/project-zarlab/igor/VIRAL_CORRECTION/tools/pollux/pollux
 * fiona: /u/home/n/ngcrawfo/project-zarlab/igor/VIRAL_CORRECTION/tools/fiona-0.2.8-Linux-x86_64/bin/fiona
 * racer: /u/home/n/ngcrawfo/project-zarlab/igor/VIRAL_CORRECTION/tools/racer/RACER
@@ -13,4 +13,3 @@ bfc-kmc: /u/home/n/ngcrawfo/project-zarlab/igor/VIRAL_CORRECTION/tools/bfc-kmc/b
 * ECHO: /u/home/n/ngcrawfo/project-zarlab/igor/VIRAL_CORRECTION/tools/echo_v1_12/ErrorCorrection.py
 * RECKONER: /u/home/b/blhill/local/bin/reckoner
 * SGA: /u/home/b/blhill/local/bin/sga
-* BLESS: /u/home/h/harryyan/bless/bless
