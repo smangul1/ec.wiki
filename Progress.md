@@ -11,3 +11,4 @@ DAY OFF
 - Brian - working on RECKONER
 - Doug - running SOAP, coral, and BFC for S1 and T1 datasets
 - Linus - running Quake? with normal and separate steps
+- Harry - bless on S1 and T1
