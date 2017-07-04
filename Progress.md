@@ -9,4 +9,4 @@ DAY OFF
 - Serghei - I am working on  manuscript 
 - German and Taylor - working on Quake
 - Brian - working on RECKONER
-
+- Doug - running SOAP, coral, and BFC for S1 and T1 datasets
