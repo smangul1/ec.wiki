@@ -1,3 +1,6 @@
+# July 12th, 2017
+- German and Taylor - working on Bless
+
 # July 6, 2017
 # July 5, 2017
 # July 4, 2017
