@@ -1,3 +1,6 @@
+# July 17th, 2017
+- German and Taylor - submitted Bless qsub array for S1_t1
+
 # July 12th, 2017
 - German and Taylor - working on Bless on S1_t1
 
