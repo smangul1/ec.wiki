@@ -5,6 +5,7 @@
 | Musket | S1 new | /u/home/a/arvin/bin/musket -k 19 3000000000 -o $OUTFILE $INFILE | 
 | Musket | T3 |  |
 | Bless | T3 | ./bless -read1 $FORWARD_FASTQ -read2 $REVERSE_FASTQ -load prefix -prefix $PREFIX -kmerlength $KMER_LENGTH |
+| Bless | S1 | . /u/local/Modules/default/init/modules.sh; module load openmpi; module load gcc/4.9.3; /u/home/h/harryyan/project-eeskin/serghei/v1p02/bless -read1 /u/scratch2/n/ngcrawfo/ERROR_CORRECTION/wgs_simulation/datasets2/t1/rl_50_cov_4.1.fastq -read2 /u/scratch2/n/ngcrawfo/ERROR_CORRECTION/wgs_simulation/datasets2/t1/rl_50_cov_4.2.fastq  -prefix /u/home/h/harryyan/project-eeskin/serghei/S1/t1/rl_50_cov_4_ -kmerlength 18 
 | Fiona | T3 | /u/home/n/ngcrawfo/project-zarlab/igor/VIRAL_CORRECTION/tools/fiona-0.2.8-Linux-x86_64/bin/fiona -g 3400 /u/home/r/rlittman/project-zarlab/T3_tests/combined_T3.fasta output.fasta |
 | Fiona | S1 new | /u/home/n/ngcrawfo/project-zarlab/igor/VIRAL_CORRECTION/tools/fiona-0.2.8-Linux-x86_64/bin/fiona -g 3000000000  /u/home/p/parthing/project-zarlab/s1/concatenated/$INFILE.fastq /u/home/p/parthing/project-zarlab/s1/fiona_output/$OUTPUT.fastq |
 | Fiona | T1 | /u/home/n/ngcrawfo/project-zarlab/igor/VIRAL_CORRECTION/tools/fiona-0.2.8-Linux-x86_64/bin/fiona -g 3400 /u/home/p/parthing/project-zarlab/fiona/t1/data/$INFILE.fastq /u/home/p/parthing/project-zarlab/fiona/t1/fiona_out_t1_$OUTFILE.fastq |
