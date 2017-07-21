@@ -1,3 +1,6 @@
+# July 20th, 2017 
+- Harry - S1_t1 and S1_t2 is finished for Bless. Page updated
+
 # July 17th, 2017
 - German and Taylor - submitted Bless qsub array for S1_t1
 
