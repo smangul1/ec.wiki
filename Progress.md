@@ -1,3 +1,9 @@
+# July 25th, 2017
+- German and Taylor - running S2 data sets for Fiona
+
+# July 24th, 2017 
+- German and Taylor - S2 is finished for Bless. Page updated 
+
 # July 20th, 2017 
 - Harry - S1_t1 and S1_t2 is finished for Bless. Page updated
 
