@@ -1,3 +1,6 @@
+# July 26th, 2017
+- German and Taylor - running S2 data sets for Pollux, the corrected data files in the progress table were empty
+
 # July 25th, 2017
 - German and Taylor - running S2 data sets for Fiona, the corrected data files in the progress table were empty
 
