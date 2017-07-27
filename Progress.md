@@ -1,3 +1,7 @@
+
+# July 27th, 2017 
+- German and Taylor - S2 is finished for Pollux. Running S2 data sets for Lighter, the corrected data files in the progress table were empty. Table updated. 
+
 # July 26th, 2017
 - German and Taylor - S2 is finished for Fiona. Running S2 data sets for Pollux, the corrected data files in the progress table were empty. Table updated.
 
