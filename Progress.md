@@ -1,3 +1,5 @@
+# August 3rd, 2017 
+-German and Taylor - running S2 data for Racer.
 
 # July 27th, 2017 
 - German and Taylor - S2 is finished for Pollux. Running S2 data sets for Lighter and Musket, the corrected data files in the progress table were empty. 
