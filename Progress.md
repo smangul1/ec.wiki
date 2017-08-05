@@ -1,3 +1,6 @@
+# August 5th, 2017 
+-German and Taylor - S2 on Racer is done, table updated.
+
 # August 3rd, 2017 
 -German and Taylor - running S2 data for Racer.
 
