@@ -1,5 +1,21 @@
+
+
+
+
+
+
+# Similar study
+
+- https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4965716/  A comparative study of k-spectrum-based error correction methods for next-generation sequencing data analysis
+
+
+
+
+
 - github page example
 - https://github.com/ga4gh/benchmarking-tools
+
+
 
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5221426/
 Iterative error correction of long sequencing reads maximizes accuracy and improves contig assembly
