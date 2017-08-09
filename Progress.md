@@ -1,3 +1,6 @@
+# August 8th, 2017 
+-German and Taylor - Working on SOAPdenovo corrector.
+
 # August 5th, 2017 
 -German and Taylor - S2 on Racer is done, table updated.
 
