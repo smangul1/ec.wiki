@@ -43,7 +43,7 @@ input :
 2. kmer size/ genome length 
 
 output :
-1. single fastq file with all reads. In case the output of the tools is  fasta - convert to fastq 
+1. single fastq file with all reads compressed! In case the output of the tools is  fasta - convert to fastq 
 ```
 
 # STEPS ----
