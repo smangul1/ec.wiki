@@ -5,3 +5,5 @@ Parth Ingle <parthingle@g.ucla.edu>
 Brian Hill <brian.l.hill11@gmail.com>
 
 Linus Chen <u6.30cl@gmail.com>
+
+Douglas Yao <douglasyao@g.ucla.edu>
