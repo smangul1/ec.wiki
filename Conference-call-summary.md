@@ -15,6 +15,14 @@
 - write for each tool a wrapper. For example like Kevin did 
 https://github.com/smangul1/ec/blob/master/scripts/run_racer.sh
 
+```
+input : 
+1. fastq
+2. kmer size/ genome length 
+
+output :
+1. single fastq file with all reads. In case the output of the tools is  fasta - convert to fastq 
+```
 
 # STEPS ----
 - Make sure the read names in EC files are correct i.e. /1 /2
