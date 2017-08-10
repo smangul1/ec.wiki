@@ -36,6 +36,7 @@ Note : I will write the names of the tools to be used
 https://github.com/smangul1/ec/blob/master/scripts/run_racer.sh
 
 - Please coordinate here --
+
 Pollux: Russell
 ```
 input : 
