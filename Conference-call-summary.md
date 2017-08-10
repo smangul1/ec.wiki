@@ -25,6 +25,8 @@ Note : I will write the names of the tools to be used
 - write for each tool a wrapper. For example like Kevin did 
 https://github.com/smangul1/ec/blob/master/scripts/run_racer.sh
 
+- Please coordinate here --
+
 ```
 input : 
 1. fastq
