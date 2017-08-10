@@ -1,3 +1,6 @@
+# Format of the input data 
+- /1 /2
+
 # Storage, Google Drive
 - to have one directory. 
 # SE vs PE
