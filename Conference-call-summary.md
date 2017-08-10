@@ -28,7 +28,6 @@ Note : I will write the names of the tools to be used
 2. Check the log file to make sure it looks OK with no errors
 3. Check the run.sh file to make sure the kmer size is correct and the input files are correct etc
 4. Check the read names to make sure they are identical to original read names
-5. 
 
 # File compression 
 - remove the redundant reads i.e. the reads which were not changed 
