@@ -13,5 +13,5 @@
 - remove the redundant reads i.e. the reads which were not changed 
 
 # STEPS ----
-- Make sure the read names are correct i.e. /1 /2
+- Make sure the read names in EC files are correct i.e. /1 /2
 - merge into a single file. 
