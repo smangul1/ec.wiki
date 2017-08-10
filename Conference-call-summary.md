@@ -6,7 +6,12 @@
 # SE vs PE
 - PE : input _1.fastq _2.fastq
 - SE: input merged fasta (using cat f1 f2 >f_input) OUTPUT : out_fastq
-# Output file name  
+# Output file name 
+```
+sample.fastq
+sample_fiona.fastq
+```
+ 
 # Reproducibility scripts
 # Peer review  
 # File compression 
