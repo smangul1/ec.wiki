@@ -22,7 +22,7 @@ Note : I will write the names of the tools to be used
 - Russell. Email Russell in case you are interested to contribute 
 # Peer review  
 
-- Before Person 1 transfers to shared directory Person 2 needs to 
+- Before Person 1 transfers to shared directory he/she needs to get OK from Person2. Person 2 needs to 
 
 1. Chech the number of reads in EC file = original file . wc -l 
 2. Check the log file to make sure it looks OK with no errors
