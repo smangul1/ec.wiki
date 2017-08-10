@@ -1,6 +1,7 @@
 # Storage, Google Drive
 - to have one directory. 
 # SE vs PE
+- PE : input _1.fastq _2.fastq
 # Output file name  
 # Reproducibility scripts
 # Peer review  
