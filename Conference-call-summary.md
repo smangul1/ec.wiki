@@ -18,6 +18,8 @@ Note : I will write the names of the tools to be used
 - Quake 
  
 # Reproducibility scripts
+
+- Russell. Email Russell in case you are interested to contribute 
 # Peer review  
 # File compression 
 - remove the redundant reads i.e. the reads which were not changed 
