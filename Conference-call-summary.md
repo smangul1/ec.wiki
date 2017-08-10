@@ -10,7 +10,12 @@
 ```
 sample.fastq
 sample_fiona.fastq
+
+Note : I will write the names of the tools to be used
 ```
+
+# Tools to remove 
+- Quake 
  
 # Reproducibility scripts
 # Peer review  
