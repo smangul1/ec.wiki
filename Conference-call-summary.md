@@ -2,7 +2,7 @@
 - to have one directory. 
 # SE vs PE
 - PE : input _1.fastq _2.fastq
-- SE: input merged fasta (using cat f1 f2 >f)
+- SE: input merged fasta (using cat f1 f2 >f_input) OUTPUT : out_fastq
 # Output file name  
 # Reproducibility scripts
 # Peer review  
