@@ -21,6 +21,9 @@ Note : I will write the names of the tools to be used
 
 - Russell. Email Russell in case you are interested to contribute 
 # Peer review  
+
+- 1. Chech the number of reads in EC file = original file . wc -l 
+
 # File compression 
 - remove the redundant reads i.e. the reads which were not changed 
 # Wrapper 
