@@ -11,6 +11,10 @@
 # Peer review  
 # File compression 
 - remove the redundant reads i.e. the reads which were not changed 
+# Wrapper 
+- write for each tool a wrapper. For example like Kevin did 
+https://github.com/smangul1/ec/blob/master/scripts/run_racer.sh
+
 
 # STEPS ----
 - Make sure the read names in EC files are correct i.e. /1 /2
