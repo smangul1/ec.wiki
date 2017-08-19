@@ -13,3 +13,5 @@ Russell Littman <russell.j.littman@gmail.com>
 Taylor Shabani <tshabani9@gmail.com>
 
 Benjamin Statz <btstatz@gmail.com>
+
+German Shabanets <gerashabanets@gmail.com>
