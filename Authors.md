@@ -1,2 +1,5 @@
 - +Nicholas Wu
 - +Ren Sun
+- Jan 
+- Mihai Pop
+- Katya
