@@ -7,6 +7,7 @@ http://www.biorxiv.org/content/early/2017/05/28/143289.full.pdf+html
 
 # Similar study
 
+
 - https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4965716/  A comparative study of k-spectrum-based error correction methods for next-generation sequencing data analysis
 
 
