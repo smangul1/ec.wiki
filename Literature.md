@@ -1,4 +1,8 @@
 
+# Nice presentation about error correction
+
+https://www.cs.jhu.edu/~langmea/resources/lecture_notes/error_correction.pdf
+
 # Figures and paper structure
 http://www.biorxiv.org/content/early/2017/05/28/143289.full.pdf+html
 
